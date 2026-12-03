@@ -4,7 +4,7 @@
 
 <section class="release" id="unreleased">
 
-## Unreleased (2026-11-30)
+## Unreleased (2026-12-03)
 
 <section class="features">
 
@@ -22,6 +22,8 @@
 
 <details>
 
+-   [`7740cb5`](https://github.com/stdlib-js/stdlib/commit/7740cb5c33f32ef6cab7bea7f5d857a5f7221cd7) - **docs:** update Markdown equation elements _(by stdlib-bot)_
+-   [`18fb10f`](https://github.com/stdlib-js/stdlib/commit/18fb10f81c7d6e58b58bbe2212364d4d3c858ccf) - **docs:** update Markdown equation SVGs _(by stdlib-bot)_
 -   [`13936ac`](https://github.com/stdlib-js/stdlib/commit/13936ac7a4c741ffd79dc54c6c453f652a314b17) - **docs:** fix heading [(#17003)](https://github.com/stdlib-js/stdlib/pull/17003) _(by Philipp Burckhardt)_
 -   [`b42091b`](https://github.com/stdlib-js/stdlib/commit/b42091b5ada8ff53c4b448623145c43ad9d097aa) - **docs:** align JSDoc and C comments [(#12911)](https://github.com/stdlib-js/stdlib/pull/12911) _(by Philipp Burckhardt, Athan Reines)_
 -   [`56f1b9b`](https://github.com/stdlib-js/stdlib/commit/56f1b9b0b7979f0ed7c02953c6aad836246017d7) - **docs:** update parameter type and add keyword [(#12729)](https://github.com/stdlib-js/stdlib/pull/12729) _(by Philipp Burckhardt)_
